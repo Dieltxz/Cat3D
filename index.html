@@ -74,6 +74,15 @@
   .pay{background:#1FA855;color:#fff;border:0;border-radius:10px;padding:13px;font-weight:700}
   .pay:disabled{opacity:.5;cursor:not-allowed}
   .clear{background:none;border:0;color:var(--muted);text-decoration:underline}
+
+  /* Referencias bibliográficas */
+  .refs{max-width:1100px;margin:0 auto 60px;padding:28px 24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+  .refs h2{font-family:var(--display);font-size:1.5rem;margin-bottom:14px;color:var(--ink)}
+  .refs-list{list-style:none;padding:0;display:grid;gap:10px;font-size:.92rem;color:var(--muted)}
+  .refs-list li{padding-left:24px;text-indent:-24px;overflow-wrap:anywhere}
+  .refs-list a{color:var(--brand);text-decoration:none}
+  .refs-list a:hover{text-decoration:underline}
+
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -100,6 +109,33 @@
 </div>
 
 <main class="grid" id="catalog"></main>
+
+<section class="refs" id="referencias" aria-labelledby="refs-title">
+  <h2 id="refs-title">Referencias bibliográficas del informe</h2>
+  <ul class="refs-list">
+    <li>Anastasiadou, C., &amp; Vettese, S. (2019). From souvenirs to 3D printed souvenirs: Exploring the capabilities of additive manufacturing technologies in (re)-framing tourist souvenirs. <em>Tourism Management</em>, 71, 428–442. <a href="https://doi.org/10.1016/j.tourman.2018.10.032" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.tourman.2018.10.032</a></li>
+    <li>Atayde, E., &amp; Balderrama Armendariz, C. O. (2025). Impresión 3D: Una solución rápida para moldes de plásticos. <em>Ciencia Vital</em>, 3(2). <a href="https://doi.org/10.20983/cienciavital.2025.02.apl.06" target="_blank" rel="noopener noreferrer">https://doi.org/10.20983/cienciavital.2025.02.apl.06</a></li>
+    <li>Bansal, B. (2022, 7 de septiembre). Global: The what and when of global gifting habits. <em>YouGov</em>. <a href="https://yougov.com/en-gb/articles/43698-global-what-and-when-global-gifting-habits" target="_blank" rel="noopener noreferrer">https://yougov.com/en-gb/articles/43698-global-what-and-when-global-gifting-habits</a></li>
+    <li>Castillejos, E. (2026, 8 de mayo). Día de las Madres: ¿Qué regalos buscan los mexicanos y qué presupuesto destinarán este 2026? <em>The Markethink</em>. <a href="https://www.themarkethink.com/investigacion-de-mercados/regalos-y-presupuesto-dia-de-las-madres-2026/" target="_blank" rel="noopener noreferrer">https://www.themarkethink.com/investigacion-de-mercados/regalos-y-presupuesto-dia-de-las-madres-2026/</a></li>
+    <li>Cojocaru, V., Frunzaverde, D., Miclosina, C. O., &amp; Marginean, G. (2022). The influence of the process parameters on the mechanical properties of PLA specimens produced by fused filament fabrication—A review. <em>Polymers</em>, 14(5), 886. <a href="https://doi.org/10.3390/polym14050886" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/polym14050886</a></li>
+    <li>Erazo-Arteaga, V. A. (2022). El diseño, la manufactura y análisis asistido por computadora (CAD/CAM/CAE) y otras técnicas de fabricación digital en el desarrollo de productos en América Latina. <em>Información Tecnológica</em>, 33(2), 297–308. <a href="https://doi.org/10.4067/S0718-07642022000200297" target="_blank" rel="noopener noreferrer">https://doi.org/10.4067/S0718-07642022000200297</a></li>
+    <li>European Commission, Joint Research Centre. (2024, 2 de julio). Advanced manufacturing industry is growing significantly in the EU. <a href="https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/advanced-manufacturing-industry-growing-significantly-eu-2024-07-02_en" target="_blank" rel="noopener noreferrer">https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/advanced-manufacturing-industry-growing-significantly-eu-2024-07-02_en</a></li>
+    <li>Goudswaard, M., Nassehi, A., &amp; Hicks, B. (2023). A generative-based design methodology to enable the democratisation of 3D printing. <em>Design Science</em>, 9, e21. <a href="https://doi.org/10.1017/dsj.2023.19" target="_blank" rel="noopener noreferrer">https://doi.org/10.1017/dsj.2023.19</a></li>
+    <li>Guerrero, J. A., &amp; Bigas, N. (2026, 9 de junio). La industria del souvenir estalla por el aumento del turismo masivo. <em>Universitat Oberta de Catalunya</em>. <a href="https://www.uoc.edu/es/news/2026/industria-souvenir-turismo-masivo-uoc" target="_blank" rel="noopener noreferrer">https://www.uoc.edu/es/news/2026/industria-souvenir-turismo-masivo-uoc</a></li>
+    <li>H. Ayuntamiento de Matehuala. (2022, 18 de febrero). <em>Plan Municipal de Desarrollo 2021-2024</em>. Periódico Oficial del Estado de San Luis Potosí.</li>
+    <li>Instituto Nacional de Estadística y Geografía. (2020). <em>Panorama sociodemográfico de San Luis Potosí: Censo de Población y Vivienda 2020</em>. <a href="https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825197971.pdf" target="_blank" rel="noopener noreferrer">https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825197971.pdf</a></li>
+    <li>Instituto Nacional de Estadística y Geografía. (2024). <em>Censos Económicos 2024</em>. <a href="https://www.inegi.org.mx/programas/ce/2024/" target="_blank" rel="noopener noreferrer">https://www.inegi.org.mx/programas/ce/2024/</a></li>
+    <li>Instituto Nacional de Estadística y Geografía. (2025, 6 de mayo). <em>Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH) 2024: Reporte de resultados</em>. <a href="https://www.inegi.org.mx/programas/endutih/2024/" target="_blank" rel="noopener noreferrer">https://www.inegi.org.mx/programas/endutih/2024/</a></li>
+    <li>Instituto Nacional de Estadística y Geografía. (2025, julio). <em>Censos Económicos 2024: Resultados definitivos</em>. Conferencia de prensa. <a href="https://en.www.inegi.org.mx/contenidos/programas/ce/2024/doc/ce2024_presenta.pdf" target="_blank" rel="noopener noreferrer">https://en.www.inegi.org.mx/contenidos/programas/ce/2024/doc/ce2024_presenta.pdf</a></li>
+    <li>Jung, S., Kara, L. B., Nie, Z., Simpson, T. W., &amp; Whitefoot, K. S. (2023). Is additive manufacturing an environmentally and economically preferred alternative for mass production? <em>Environmental Science &amp; Technology</em>, 57(16), 6373–6386. <a href="https://doi.org/10.1021/acs.est.2c04927" target="_blank" rel="noopener noreferrer">https://doi.org/10.1021/acs.est.2c04927</a></li>
+    <li>Miyamoto Gómez, O. S. (2023, septiembre). Impresión 3D. Hágalo usted mismo. <em>¿Cómo ves?</em>, Universidad Nacional Autónoma de México. <a href="https://www.comoves.unam.mx/numeros/articulo/203/impresion-3d-hagalo-usted-mismo" target="_blank" rel="noopener noreferrer">https://www.comoves.unam.mx/numeros/articulo/203/impresion-3d-hagalo-usted-mismo</a></li>
+    <li>Novak, E., Brannon, M., Librea-Carden, M. R., &amp; Haas, A. L. (2021). A systematic review of empirical research on learning with 3D printing technology. <em>Journal of Computer Assisted Learning</em>, 37(5), 1455–1478. <a href="https://doi.org/10.1111/jcal.12585" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/jcal.12585</a></li>
+    <li>Prasad, G., Arunav, H., Dwight, S., Ghosh, M. B., Jayadev, A., &amp; Nair, D. I. (2024). Advancing sustainable practices in additive manufacturing: A comprehensive review on material waste recyclability. <em>Sustainability</em>, 16(23), 10246. <a href="https://doi.org/10.3390/su162310246" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/su162310246</a></li>
+    <li>Sandanamsamy, L., Harun, W. S. W., Ishak, I., Romlay, F. R. M., Kadirgama, K., Ramasamy, D., Idris, S. R. A., &amp; Tsumori, F. (2022). A comprehensive review on fused deposition modelling of polylactic acid. <em>Progress in Additive Manufacturing</em>. <a href="https://doi.org/10.1007/s40964-022-00356-w" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s40964-022-00356-w</a></li>
+    <li>Wilkins, H. (2011). Souvenirs: What and why we buy. <em>Journal of Travel Research</em>, 50(3), 239–247. <a href="https://doi.org/10.1177/0047287510362782" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/0047287510362782</a></li>
+    <li>Zhou, L., Miller, J., Vezza, J., Mayster, M., Raffay, M., Justice, Q., Al Tamimi, Z., Hansotte, G., Sunkara, L. D., &amp; Bernat, J. (2024). Additive manufacturing: A comprehensive review. <em>Sensors</em>, 24(9), 2668. <a href="https://doi.org/10.3390/s24092668" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/s24092668</a></li>
+  </ul>
+</section>
 
 <div class="overlay" id="overlay"></div>
 <aside id="cart" aria-label="Carrito de compras">
